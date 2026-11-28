@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kopi Sore</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kopi Sore</h1>
+      <span class="kick">Film pendek · 41 detik</span>
+    </header>
+
+    <div class="stage" id="stage">
+      <canvas id="cv" role="img" aria-label="Film pendek enam adegan: warung kopi kecil buka saat subuh, pembeli pertama, antrean ramai, pesanan online, grafik omzet naik 32 kali lipat, dan akhirnya seribu gelas sehari."></canvas>
+      <div class="poster" id="poster">
+        <button id="big" type="button" aria-label="Putar film">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 3.5v17L20 12z" fill="currentColor"/>
+          </svg>
+        </button>
+        <div class="ptxt">
+          <strong>Kopi Sore</strong>
+          <span>Film pendek tentang penjualan · 41 detik · pakai suara</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ctl">
+      <button id="pp" type="button">Putar</button>
+      <span id="tm">0:00 / 0:41</span>
+      <input id="sk" type="range" min="0" max="4100" value="0" aria-label="Posisi film">
+      <button id="mu" type="button">Suara: nyala</button>
+      <button id="fs" type="button">Layar penuh</button>
+    </div>
+
+    <div class="chap" id="chap"></div>
+    <p class="note">Kisah, nama warung, dan semua angka dalam film ini fiktif. Spasi memutar atau menjeda, panah kiri dan kanan melompat 5 detik.</p>
+  </div>
+
+  <!-- Modul JavaScript dimuat berurutan sesuai ketergantungan -->
+  <script src="js/utils.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/scenes.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/player.js"></script>
+</body>
+</html>
